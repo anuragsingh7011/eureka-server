@@ -1,0 +1,9 @@
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false   # Eureka server does not register itself
+    fetch-registry: false         # Eureka server does not fetch registry
+  instance:
+    hostname: localhost
